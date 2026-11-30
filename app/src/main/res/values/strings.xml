@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">通话非全屏</string>
+    <string name="module_description">让 HyperOS 的通话界面按游戏模式显示：来电/接听不再全屏，以小窗呈现，双击可放大。</string>
+    <string-array name="xposedscope">
+        <item>com.android.incallui</item>
+    </string-array>
+</resources>
