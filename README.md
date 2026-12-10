@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **本模块是 LSPosed / Vector 模块（Xposed 框架），不是 Magisk/KernelSU 模块。**
+> 必须先在 Vector（或 LSPosed）中启用并勾选作用域 `com.android.incallui` 才会生效。
+> 模块本身不需要 root：有 root 只是方便装 Vector；没有 root 但已装 Vector/LSPosed 也能用。
+
 # 通话非全屏（InCall Freeform）
 
 **通过 hook 进 MIUI 系统自带游戏工具箱接听电话的功能，让全局可接听电话时不弹出前台全屏弹窗。**
